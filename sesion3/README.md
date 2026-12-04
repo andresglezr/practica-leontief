@@ -1,6 +1,6 @@
 # Sesión 3 · El mundo en una tabla
 
-El modelo multirregional con la tabla FIGARO de Eurostat: huella de carbono de España y aranceles.
+El modelo multirregional con la tabla FIGARO de Eurostat: huella de carbono de España, inversión en electrónica de EE. UU. y aranceles.
 
 ## Archivos
 
@@ -27,9 +27,12 @@ julia huella_espana.jl
 
 La primera vez descarga los datos en la carpeta `datos/`, junto al script (unos 50 MB). Después tarda unos segundos.
 
-### Próximamente
+### Ejercicios en Excel
 
-- Tabla FIGARO agregada a 6 regiones × 64 ramas, para trabajarla en Excel.
+Dos tablas FIGARO 2022 agregadas para trabajarlas en Excel. Cada archivo trae el enunciado en la primera hoja y solo los datos, sin fórmulas.
+
+- [`huella_espana_6x5.xlsx`](huella_espana_6x5.xlsx): huella de carbono de la demanda final española. 6 regiones × 5 sectores (30 en total), con la demanda final de cada región, el VAB, la producción y las emisiones de cada sector.
+- [`ia_eeuu_5x5.xlsx`](ia_eeuu_5x5.xlsx): ¿cuánto del valor añadido que genera la inversión de EE. UU. en electrónica se queda en EE. UU.? 5 regiones × 5 sectores (25 en total), con la inversión de EE. UU. en una hoja aparte.
 
 ## Fuentes
 
