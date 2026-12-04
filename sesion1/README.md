@@ -23,7 +23,7 @@ Apuntes y hoja de Excel de la clase de máster sobre el modelo input-output de L
 |---|---|---|---|
 | 1 | Matriz de coeficientes técnicos, A | B11:D13 | `=B3/B$7` y arrastrar |
 | 2 | Matriz identidad, I | F11:H13 | `=M.UNIDAD(3)` |
-| 3 | I − A | B16:D18 | restar las dos matrices |
+| 3 | I − A | B16:D18 | `=M.UNIDAD(3)-B11:D13` |
 | 4 | Inversa de Leontief, L = (I − A)⁻¹ | F16:H18 | `=MINVERSA(B16:D18)` |
 | 5 | Multiplicadores de producción | F19:H19 | `=SUMA(F16:F18)` y arrastrar |
 | 6 | Impacto de un shock, Δx = L·Δf | C22:C24 | `=MMULT(F16:H18;B22:B24)` |
