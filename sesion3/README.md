@@ -1,5 +1,8 @@
 # Sesión 3 · El mundo en una tabla
 
+> [!IMPORTANT]
+> **¿Queréis el libro de Miller y Blair (2022) en el que se basan los apuntes? Escribidme un correo a [andresgonzalez.rodriguez@usc.es](mailto:andresgonzalez.rodriguez@usc.es).**
+
 Un repaso del modelo con una receta de cocina, la paradoja de Leontief con la tabla completa del INE y el modelo multirregional con la tabla FIGARO de Eurostat. Las aplicaciones son la huella de carbono de España, dónde se queda el valor de la inversión de EE. UU. en electrónica y la exposición de cada país a un corte del comercio con China.
 
 ## Archivos

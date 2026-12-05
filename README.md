@@ -1,5 +1,11 @@
 # Práctica del modelo input-output de Leontief
 
+> [!IMPORTANT]
+> ## 📘 ¿Queréis el libro de Miller y Blair?
+> Los apuntes siguen el manual de referencia del análisis input-output, **Miller, R. E. y Blair, P. D. (2022). *Input-Output Analysis. Foundations and Extensions*, 3.ª ed. Cambridge University Press**.
+>
+> **Si lo queréis, escribidme un correo a [andresgonzalez.rodriguez@usc.es](mailto:andresgonzalez.rodriguez@usc.es).**
+
 Materiales de las clases de análisis input-output del Máster en Desenvolvemento Económico e Innovación (DEIN) de la Universidade de Santiago de Compostela. Cada sesión tiene su carpeta.
 
 | Sesión | Carpeta | Contenido |
