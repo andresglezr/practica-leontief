@@ -5,7 +5,7 @@ Un repaso del modelo con una receta de cocina, la paradoja de Leontief con la ta
 ## Archivos
 
 - [`presentacion_sesion3.html`](presentacion_sesion3.html): presentación de la sesión (41 diapositivas). Descargadla y abridla en el navegador. Se pasa con las flechas del teclado y muchas diapositivas avanzan por pasos.
-- [`apuntes_sesion3.pdf`](apuntes_sesion3.pdf): apuntes de la sesión, a partir de Miller y Blair (2022), capítulos 3, 6, 7, 10 y 13. El repaso en una receta, la paradoja de Leontief, la tabla y el modelo multirregional, desbordamientos y retroalimentación, el modelo de Chenery y Moses, multiplicadores multirregionales, valor añadido, huella de carbono y extracción hipotética, con un ejemplo de juguete de dos sectores y tres países.
+- [`apuntes_sesion3.pdf`](apuntes_sesion3.pdf): apuntes de la sesión, a partir de Miller y Blair (2022), capítulos 3, 6, 7, 10 y 13. El repaso en una receta, la paradoja de Leontief, la tabla y el modelo multirregional, desbordamientos y retroalimentación, por qué todo se calcula con la misma inversa, el modelo de Chenery y Moses, multiplicadores multirregionales, valor añadido, la huella de carbono paso a paso y extracción hipotética, con un ejemplo de juguete de dos sectores y tres países.
 - [`enunciados_sesion3.pdf`](enunciados_sesion3.pdf): enunciados de los tres ejercicios.
 - [`soluciones_sesion3.pdf`](soluciones_sesion3.pdf): soluciones explicadas paso a paso, con los resultados y las respuestas a los «para pensar».
 
