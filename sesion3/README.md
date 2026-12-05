@@ -17,7 +17,7 @@ Un repaso del modelo con una receta de cocina, la paradoja de Leontief con la ta
 | 2. La huella de carbono de España, FIGARO 2022 con 6 regiones × 5 sectores | [`huella_espana_6x5.xlsx`](huella_espana_6x5.xlsx) | [`huella_espana_6x5_resuelto.xlsx`](huella_espana_6x5_resuelto.xlsx) |
 | 3. La inversión de EE. UU. en electrónica, FIGARO 2022 con 5 regiones × 5 sectores | [`ia_eeuu_5x5.xlsx`](ia_eeuu_5x5.xlsx) | [`ia_eeuu_5x5_resuelto.xlsx`](ia_eeuu_5x5_resuelto.xlsx) |
 
-Los archivos para hacer traen los datos y las hojas preparadas, con las celdas de cálculo en amarillo y vacías, salvo el del ejercicio 3, que solo trae el enunciado y los datos. Los resueltos tienen todas las fórmulas. La matriz I − A se calcula con `M.UNIDAD(n)` menos A, la inversa con `MINVERSA` y los productos con `MMULT`.
+Los archivos para hacer traen el enunciado, los datos y las hojas preparadas, con las celdas de cálculo vacías y en amarillo. Los resueltos tienen todas las fórmulas. La matriz I − A se calcula con `M.UNIDAD(n)` menos A, la inversa con `MINVERSA` y los productos con `MMULT`.
 
 ### `huella_espana.jl`
 
