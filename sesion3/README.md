@@ -1,8 +1,23 @@
 # Sesión 3 · El mundo en una tabla
 
-El modelo multirregional con la tabla FIGARO de Eurostat: huella de carbono de España, inversión en electrónica de EE. UU. y aranceles.
+Un repaso del modelo con una receta de cocina, la paradoja de Leontief con la tabla completa del INE y el modelo multirregional con la tabla FIGARO de Eurostat. Las aplicaciones son la huella de carbono de España, dónde se queda el valor de la inversión de EE. UU. en electrónica y la exposición de cada país a un corte del comercio con China.
 
 ## Archivos
+
+- [`presentacion_sesion3.html`](presentacion_sesion3.html): presentación de la sesión (41 diapositivas). Descargadla y abridla en el navegador. Se pasa con las flechas del teclado y muchas diapositivas avanzan por pasos.
+- [`apuntes_sesion3.pdf`](apuntes_sesion3.pdf): apuntes de la sesión, a partir de Miller y Blair (2022), capítulos 3, 6, 7, 10 y 13. El repaso en una receta, la paradoja de Leontief, la tabla y el modelo multirregional, desbordamientos y retroalimentación, el modelo de Chenery y Moses, multiplicadores multirregionales, valor añadido, huella de carbono y extracción hipotética, con un ejemplo de juguete de dos sectores y tres países.
+- [`enunciados_sesion3.pdf`](enunciados_sesion3.pdf): enunciados de los tres ejercicios.
+- [`soluciones_sesion3.pdf`](soluciones_sesion3.pdf): soluciones explicadas paso a paso, con los resultados y las respuestas a los «para pensar».
+
+### Ejercicios en Excel
+
+| Ejercicio | Para hacer | Resuelto |
+|---|---|---|
+| 1. La paradoja de Leontief con la tabla del INE de 2022 (64 productos) | [`paradoja_leontief.xlsx`](paradoja_leontief.xlsx) | [`paradoja_leontief_resuelto.xlsx`](paradoja_leontief_resuelto.xlsx) |
+| 2. La huella de carbono de España, FIGARO 2022 con 6 regiones × 5 sectores | [`huella_espana_6x5.xlsx`](huella_espana_6x5.xlsx) | [`huella_espana_6x5_resuelto.xlsx`](huella_espana_6x5_resuelto.xlsx) |
+| 3. La inversión de EE. UU. en electrónica, FIGARO 2022 con 5 regiones × 5 sectores | [`ia_eeuu_5x5.xlsx`](ia_eeuu_5x5.xlsx) | [`ia_eeuu_5x5_resuelto.xlsx`](ia_eeuu_5x5_resuelto.xlsx) |
+
+Los archivos para hacer traen los datos y las hojas preparadas, con las celdas de cálculo en amarillo y vacías, salvo el del ejercicio 3, que solo trae el enunciado y los datos. Los resueltos tienen todas las fórmulas. La matriz I − A se calcula con `M.UNIDAD(n)` menos A, la inversa con `MINVERSA` y los productos con `MMULT`.
 
 ### `huella_espana.jl`
 
@@ -27,14 +42,10 @@ julia huella_espana.jl
 
 La primera vez descarga los datos en la carpeta `datos/`, junto al script (unos 50 MB). Después tarda unos segundos.
 
-### Ejercicios en Excel
-
-Dos tablas FIGARO 2022 agregadas para trabajarlas en Excel. Cada archivo trae el enunciado en la primera hoja y solo los datos, sin fórmulas.
-
-- [`huella_espana_6x5.xlsx`](huella_espana_6x5.xlsx): huella de carbono de la demanda final española. 6 regiones × 5 sectores (30 en total), con la demanda final de cada región, el VAB, la producción y las emisiones de cada sector.
-- [`ia_eeuu_5x5.xlsx`](ia_eeuu_5x5.xlsx): ¿cuánto del valor añadido que genera la inversión de EE. UU. en electrónica se queda en EE. UU.? 5 regiones × 5 sectores (25 en total), con la inversión de EE. UU. en una hoja aparte.
-
 ## Fuentes
 
+- INE, Contabilidad Nacional Anual de España, Tablas Input-Output 2022: <https://ine.es/daco/daco42/cne24/cne_tio_22.xlsx>
 - Eurostat, FIGARO, edición 2026, tablas industria por industria (CIRCABC).
 - Eurostat, Greenhouse gas emission footprints (`env_ac_ghgfp`).
+- Miller, R. E. y Blair, P. D. (2022). *Input-Output Analysis. Foundations and Extensions*, 3.ª ed. Cambridge University Press.
+- Chen, W., Los, B., McCann, P., Ortega-Argilés, R., Thissen, M. y van Oort, F. (2018). «The continental divide? Economic exposure to Brexit in regions and countries on both sides of The Channel». *Papers in Regional Science*, 97(1), 25-54.
