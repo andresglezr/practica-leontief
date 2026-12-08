@@ -4,7 +4,10 @@
 > ## 📘 ¿Queréis el libro de Miller y Blair?
 > Los apuntes siguen el manual de referencia del análisis input-output, **Miller, R. E. y Blair, P. D. (2022). *Input-Output Analysis. Foundations and Extensions*, 3.ª ed. Cambridge University Press**.
 >
-> **Si lo queréis, escribidme un correo a [andresgonzalez.rodriguez@usc.es](mailto:andresgonzalez.rodriguez@usc.es).**
+> ## 🎓 ¿Queréis hacer el TFM conmigo?
+> Modelos input-output, tablas multirregionales, huella de carbono, comercio o equilibrio general. Si os interesa alguno de estos temas para el TFM, contadme qué os gustaría hacer.
+>
+> **Para las dos cosas, escribidme un correo a [andresgonzalez.rodriguez@usc.es](mailto:andresgonzalez.rodriguez@usc.es).**
 
 Materiales de las clases de análisis input-output del Máster en Desenvolvemento Económico e Innovación (DEIN) de la Universidade de Santiago de Compostela. Cada sesión tiene su carpeta.
 
